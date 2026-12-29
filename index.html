@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Câmbio & IOF</title>
+    <link rel="stylesheet" href="./styles.css">
+
+</head>
+<body>
+
+    <main class="container">
+        <header class="topo">
+            <h1>Câmbio Digital</h1>
+            <span id="status-mercado" class="badge">Cotação ao vivo</span>
+        </header>
+
+        <p class="subtitulo">Conversão em tempo real com cálculo opcional de IOF.</p>
+
+        <!-- Valor em Reais -->
+        <div class="campo">
+            <label for="valor-brl">Valor em Reais (R$):</label>
+            <input id="valor-brl" type="number" min="1" step="0.01" placeholder="Ex: 1000.00">
+        </div>
+
+        <!-- Escolha da Moeda de Destino -->
+        <div class="campo">
+            <label for="moeda-destino">Converter para:</label>
+            <select id="moeda-destino">
+                <option value="USD">Dólar Americano (USD)</option>
+                <option value="EUR">Euro (EUR)</option>
+                <option value="GBP">Libra Esterlina (GBP)</option>
+                <option value="BTC">Bitcoin (BTC)</option>
+            </select>
+        </div>
+
+        <!-- Opção de regra de negócio bancária (IOF) -->
+        <div class="opcao-iof">
+            <input id="incluir-iof" type="checkbox" checked>
+            <label for="incluir-iof">Incluir IOF (1,1% compra de moeda estrangeira)</label>
+        </div>
+
+        <button type="button" id="btn-converter">Converter Agora</button>
+
+        <p id="mensagem-erro" class="erro"></p>
+
+        <!-- Cartão de Resultado -->
+        <section id="box-resultado" class="resultado escondido">
+            <div class="linha-info">
+                <span>Cotação Comercial:</span>
+                <strong id="cotacao-atual">R$ 0,00</strong>
+            </div>
+
+            <div class="linha-info">
+                <span>Variação (24h):</span>
+                <strong id="variacao-dia">0.00%</strong>
+            </div>
+
+            <div class="linha-info">
+                <span>IOF Aplicado:</span>
+                <strong id="valor-iof">R$ 0,00</strong>
+            </div>
+
+            <hr>
+
+            <div class="total-box">
+                <span>Você recebe aproximadamente:</span>
+                <h2 id="valor-convertido">$ 0.00</h2>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+/* 1. Reset e tipografia moderna */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* 2. Fundo escuro padrão aplicativo financeiro */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #090d16, #111827);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #f9fafb;
+}
+
+/* 3. Cartão principal */
+.container {
+    background-color: #1f2937;
+    width: 100%;
+    max-width: 440px;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #374151;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* 4. Cabeçalho com título e selo "Cotação ao vivo" */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 24px;
+    color: #ffffff;
+}
+
+.badge {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #10b981;
+    border: 1px solid #10b981;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.subtitulo {
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 24px;
+}
+
+/* 5. Campos de entrada e seleção de moeda */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    font-size: 13px;
+    color: #d1d5db;
+    font-weight: 600;
+}
+
+.campo input,
+.campo select {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #4b5563;
+    background-color: #111827;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #10b981;
+}
+
+/* 6. Caixa de seleção do IOF */
+.opcao-iof {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    font-size: 13px;
+    color: #d1d5db;
+    cursor: pointer;
+}
+
+.opcao-iof input {
+    width: 16px;
+    height: 16px;
+    accent-color: #10b981;
+    cursor: pointer;
+}
+
+/* 7. Botão principal */
+#btn-converter {
+    width: 100%;
+    background-color: #10b981;
+    color: #064e3b;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btn-converter:hover {
+    background-color: #34d399;
+}
+
+.erro {
+    color: #f87171;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 12px;
+    min-height: 18px;
+}
+
+/* 8. Extrato de resultado */
+.resultado {
+    background-color: #111827;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.escondido {
+    display: none;
+}
+
+.linha-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 10px;
+}
+
+.linha-info strong {
+    color: #f3f4f6;
+}
+
+.resultado hr {
+    border: none;
+    border-top: 1px solid #374151;
+    margin: 14px 0;
+}
+
+.total-box {
+    text-align: center;
+}
+
+.total-box span {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.total-box h2 {
+    font-size: 28px;
+    color: #10b981;
+    margin-top: 4px;
+}
+
+/* Cores dinâmicas para alta ou queda da moeda */
+.positivo {
+    color: #10b981 !important;
+}
+
+.negativo {
+    color: #f87171 !important;
+}
